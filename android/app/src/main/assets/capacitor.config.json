@@ -1,0 +1,11 @@
+{
+	"appId": "br.com.comunicacaoalternativa.offline",
+	"appName": "Comunicação Alternativa Offline",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false
+	}
+}

@@ -1,0 +1,1 @@
+// Sincronização online removida.

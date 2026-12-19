@@ -1,0 +1,11 @@
+include ':app'
+project(':app').projectDir = new File('./android/app')
+
+include ':capacitor-android'
+project(':capacitor-android').projectDir = new File('./android/capacitor-libs/capacitor-android')
+
+include ':capacitor-community-text-to-speech'
+project(':capacitor-community-text-to-speech').projectDir = new File('./android/capacitor-libs/text-to-speech')
+
+include ':capacitor-cordova-android-plugins'
+project(':capacitor-cordova-android-plugins').projectDir = new File('./android/capacitor-cordova-android-plugins')

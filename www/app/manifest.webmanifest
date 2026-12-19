@@ -1,0 +1,17 @@
+{
+   "name": "Comunicação Alternativa Offline",
+   "short_name": "Comunicação",
+   "start_url": "../",
+   "id": "/",
+   "display": "standalone",
+   "background_color": "#fff",
+   "description": "Comunicação alternativa e aumentativa, offline",
+   "icons": [
+      {
+         "purpose": "any",
+         "sizes": "512x512",
+         "src": "img/app-icon.png",
+         "type": "image/png"
+      }
+   ]
+}

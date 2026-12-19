@@ -1,0 +1,7 @@
+// Projeto autocontido: os módulos nativos do Capacitor estão na pasta capacitor-libs (não precisa de npm/node_modules para compilar).
+// Se você rodar "npx cap sync android", este arquivo é regerado apontando para node_modules (também funciona).
+include ':capacitor-android'
+project(':capacitor-android').projectDir = new File(settingsDir, 'capacitor-libs/capacitor-android')
+
+include ':capacitor-community-text-to-speech'
+project(':capacitor-community-text-to-speech').projectDir = new File(settingsDir, 'capacitor-libs/text-to-speech')
