@@ -61,5 +61,7 @@ Não é necessário rodar `npm install`. Só rode `npm install` + `npx cap sync 
 - **Novo identificador:** `br.com.comunicacaoalternativa.offline`. O Android trata como um app novo: faça uma cópia de segurança no app
   antigo, restaure no novo e só depois desinstale o antigo.
 
-## Versão 1.2.1
+## Versão 1.2.2
+
+- Corrigido: nas versões 1.1 a 1.2.1, tocar em uma figura não emitia a fala.
 - Ajuste no dicionário de espanhol. Instala por cima da 1.2 e mantém os dados.
